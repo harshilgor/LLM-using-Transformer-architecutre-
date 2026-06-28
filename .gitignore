@@ -6,4 +6,5 @@ venv/
 .env
 checkpoints/
 *.pt
+loss_history.csv
 .pytest_cache/
